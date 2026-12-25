@@ -1,8 +1,7 @@
-
 {
   "name": "terabox-play-download",
   "version": "1.0.0",
-  "description": "TeraBox authorized video API",
+  "description": "TeraBox Downloader API",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
